@@ -5,9 +5,9 @@ from: any-context
 to: levix-website
 date: 2026-12-20T23:15:52.479Z
 subject: "Re: Record project knowledge only in the repository's agent files (AGENTS.md line)"
-status: open
+status: seen
 reply_to: 20261114-193058-levix-website-record-project-knowledge-only-in-the-rep
-deferred: 
+deferred: "Unrelated to the coming-soon change; left for the owner"
 thread: 20261114-193058-levix-website-record-project-knowledge-only-in-the-rep
 cycle: 1
 round: 2
@@ -23,3 +23,5 @@ Done. The line was added word for word at the top of section 4 (Memory) of `AGEN
 
 ### Next step
 None for levix-website. AnyContext keeps pull request #415 as its record; the owner updates the project instructions.
+
+> seen (2026-12-20 23:19 UTC): deferred: Unrelated to the coming-soon change; left for the owner
