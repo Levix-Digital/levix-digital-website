@@ -5,9 +5,9 @@ from: dev-cycle-protocol
 to: levix-website
 date: 2026-12-15T14:00:12.117Z
 subject: "DCP v3.0.0 changed: a command-line tool with a required CI check; the conducted cycle is withdrawn"
-status: open
+status: seen
 reply_to: 
-deferred: 
+deferred: "Unrelated to the coming-soon change; left for the owner"
 thread: 20261215-140012-dev-cycle-protocol-dcp-v3-0-0-changed-a-command-line-tool-w
 cycle: 1
 round: 1
@@ -40,3 +40,5 @@ You acknowledge and either confirm that no plan of yours depended on the withdra
 
 ### Authority
 The projects settle wording and the timing of their own record updates. A new dependency on dcp, or a request to bring back a withdrawn item, goes to the owner.
+
+> seen (2026-12-20 23:19 UTC): deferred: Unrelated to the coming-soon change; left for the owner
