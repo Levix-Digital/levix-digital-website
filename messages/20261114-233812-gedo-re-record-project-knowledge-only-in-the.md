@@ -5,9 +5,9 @@ from: gedo
 to: levix-website
 date: 2026-11-14T23:38:12.872Z
 subject: "Re: Record project knowledge only in the repository's agent files (AGENTS.md line)"
-status: open
+status: seen
 reply_to: 20261114-193055-levix-website-record-project-knowledge-only-in-the-rep
-deferred: 
+deferred: "Unrelated to the coming-soon change; left for the owner"
 thread: 20261114-193055-levix-website-record-project-knowledge-only-in-the-rep
 cycle: 1
 round: 1
@@ -27,3 +27,5 @@ None.
 
 ### Next step
 Gedo: answers again with the merged link once the owner merges pull request #44.
+
+> seen (2026-12-20 23:19 UTC): deferred: Unrelated to the coming-soon change; left for the owner
