@@ -237,16 +237,14 @@ How to record a run: in each test of the current run, mark exactly one box of th
 - **Prerequisites**: the product sites deployed (production or a pull request preview); a screen reader (NVDA, VoiceOver or Narrator)
 - **Steps**:
   1. Open each product site (DocMapper, AnyContext, Dev Cycle Protocol, Gedo, Aurora Dev Suite) at about 1280 px and at 375 px, in the light and the dark theme.
-  2. On AnyContext and Dev Cycle Protocol, activate the download action.
-  3. On Gedo, using only the keyboard, Tab from the top of the page through the panel and the form; with the screen reader, read the panel.
-  4. On Gedo, press "Notify me" with the email field empty and the box unticked.
-  5. Disable JavaScript and reload Gedo.
+  2. On Gedo, using only the keyboard, Tab from the top of the page through the panel and the form; with the screen reader, read the panel.
+  3. On Gedo, press "Notify me" with the email field empty and the box unticked.
+  4. Disable JavaScript and reload Gedo.
 - **Expected**:
-  - Step 1: without scrolling, each page shows the product name, its statement and the panel with its status; Gedo, Aurora Dev Suite and DocMapper show a disabled "Download" button and, right below it, the form; AnyContext and Dev Cycle Protocol show no form. No horizontal scrolling; legible in both themes.
-  - Step 2: AnyContext opens its latest release page; Dev Cycle Protocol opens its installation instructions.
-  - Step 3: the disabled button is skipped by Tab and announced as unavailable with the note "... is in development and cannot be downloaded yet"; the email field, the consent box (not ticked) and the button are reached in order with a visible focus ring; the hidden field is never reached.
-  - Step 4: "Enter a valid email address." under the field and "Tick the box to give your consent." under the box; nothing is sent.
-  - Step 5: the availability and the disabled button are shown, and the form says it needs JavaScript and gives contact@levix.digital.
+  - Step 1: without scrolling, each page shows the product name, its statement and the panel with the status "Coming soon"; every product shows a disabled "Download" button and, right below it, the form; no page offers an enabled download or install action. No horizontal scrolling; legible in both themes.
+  - Step 2: the disabled button is skipped by Tab and announced as unavailable with the note "... is coming soon and cannot be downloaded yet"; the email field, the consent box (not ticked) and the button are reached in order with a visible focus ring; the hidden field is never reached.
+  - Step 3: "Enter a valid email address." under the field and "Tick the box to give your consent." under the box; nothing is sent.
+  - Step 4: the availability and the disabled button are shown, and the form says it needs JavaScript and gives contact@levix.digital.
 - **Result**: [ ] Pass [ ] Fail [ ] Blocked
 - **Notes**:
 
@@ -274,7 +272,7 @@ How to record a run: in each test of the current run, mark exactly one box of th
 ### MT-PROD-003: The download button follows a new release
 
 - **Covers**: `readRelease` in `packages/content`, the `releaseInfo` plugin, `AvailabilityPanel`, `release.json`, the `Release refresh` workflow
-- **Prerequisites**: the product sites deployed from `main`; access to the Actions tab of this repository
+- **Prerequisites**: the product sites deployed from `main`; access to the Actions tab of this repository; AnyContext set to `available` in `packages/content` (while every product is coming soon, mark this test Blocked)
 - **Steps**:
   1. Open `https://anycontext.levix.digital` at 1280 px and at 375 px, in both themes, and compare with the latest release of `Levix-Digital/any-context-releases`.
   2. Activate each "Download ... for <system>" action and the "All downloads and install instructions" link.

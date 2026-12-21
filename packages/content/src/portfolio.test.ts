@@ -36,8 +36,8 @@ describe('portfolio', () => {
   it('carries the statuses checked against each repository', () => {
     expect(Object.fromEntries(portfolio.map((product) => [product.id, product.status]))).toEqual({
       docmapper: 'in-development',
-      anycontext: 'available',
-      devcycle: 'available',
+      anycontext: 'in-development',
+      devcycle: 'in-development',
       gedo: 'in-development',
       aurora: 'in-development',
     })
@@ -52,8 +52,8 @@ describe('portfolio', () => {
   it('gives the installable products their install source, and none to the others', () => {
     expect(Object.fromEntries(portfolio.map((product) => [product.id, product.install?.url]))).toEqual({
       docmapper: undefined,
-      anycontext: 'https://github.com/Levix-Digital/any-context-releases/releases/latest',
-      devcycle: 'https://github.com/Levix-Digital/dcp-releases',
+      anycontext: undefined,
+      devcycle: undefined,
       gedo: undefined,
       aurora: undefined,
     })
